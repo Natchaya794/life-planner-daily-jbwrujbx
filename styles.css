@@ -1,0 +1,300 @@
+/* =========================
+   1. ตั้งค่าพื้นฐาน
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background: #eef3ed;
+  color: #333;
+}
+
+/* =========================
+ 2. กล่องหลักของเว็บไซต์
+========================= */
+
+.app-container {
+  width: 100%;
+  max-width: 430px;
+  min-height: 100vh;
+  margin: auto;
+  background: #f7faf6;
+  padding: 20px 16px 95px;
+  position: relative;
+}
+
+/* =========================
+ 3. Header
+========================= */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 10px 5px;
+}
+
+.header h2 {
+  font-size: 22px;
+  color: #245c40;
+}
+
+.header p {
+  font-size: 14px;
+  color: #777;
+}
+
+.mascot {
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+}
+
+/* =========================
+ 4. Date Card
+========================= */
+
+.date-card {
+  background: white;
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px #00000008;
+  margin-bottom: 20px;
+}
+
+.date-card small {
+  color: #777;
+}
+
+.date-card h3 {
+  color: #245c40;
+  font-size: 18px;
+}
+
+.calendar-icon {
+  font-size: 25px;
+}
+
+/* =========================
+ 5. Section
+========================= */
+
+.section {
+  margin-bottom: 22px;
+}
+
+.section h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-header a {
+  color: #888;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+/* =========================
+ 6. Summary Cards
+========================= */
+
+.summary-container {
+  display: flex;
+  gap: 10px;
+}
+
+.summary-card {
+  flex: 1;
+  text-align: center;
+  padding: 15px 5px;
+  border-radius: 15px;
+}
+
+.summary-card p {
+  font-size: 13px;
+}
+
+.summary-card h2 {
+  font-size: 25px;
+}
+
+.completed {
+  background: #e1f4e8;
+  color: #27945b;
+}
+
+.doing {
+  background: #fff0d9;
+  color: #d9952c;
+}
+
+.waiting {
+  background: #fce9ec;
+  color: #d66a7a;
+}
+
+/* =========================
+ 7. Activity List
+========================= */
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 12px 8px;
+  border-radius: 13px;
+  font-size: 13px;
+}
+
+.status-icon {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.green {
+  color: #27945b;
+}
+
+.orange {
+  color: #e6a12e;
+}
+
+.gray {
+  color: #9299a1;
+}
+
+.time {
+  white-space: nowrap;
+  color: #555;
+}
+
+.activity-name {
+  flex: 1;
+}
+
+.status {
+  font-size: 11px;
+  padding: 5px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.completed-text {
+  background: #e1f4e8;
+  color: #27945b;
+}
+
+.doing-text {
+  background: #fff0d9;
+  color: #d9952c;
+}
+
+.waiting-text {
+  background: #f0f1f3;
+  color: #777;
+}
+
+/* =========================
+ 8. Add Button
+========================= */
+
+.add-button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 13px;
+  background: #229b63;
+  color: white;
+  font-family: inherit;
+  font-size: 17px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.add-button:hover {
+  background: #187e4e;
+}
+
+/* =========================
+ 9. Bottom Navigation
+========================= */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  border-top: 1px solid #e5eae5;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 3px;
+  z-index: 10;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  text-decoration: none;
+  color: #888;
+  flex: 1;
+}
+
+.nav-item span {
+  font-size: 22px;
+}
+
+.nav-item small {
+  font-size: 11px;
+}
+
+.nav-item.active {
+  color: #229b63;
+}
+
+/* =========================
+ 10. Responsive
+========================= */
+
+@media (min-width: 600px) {
+  body {
+    padding: 20px 0;
+  }
+
+  .app-container {
+    border-radius: 22px;
+    min-height: calc(100vh - 40px);
+    box-shadow: 0 5px 25px #00000010;
+  }
+
+  .bottom-nav {
+    bottom: 20px;
+  }
+}

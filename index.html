@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>LINE Planner</title>
+
+    <!-- LINE LIFF SDK -->
+    <script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="script.js"></script>
+    
+  </head>
+  <div class="app-container">
+
+    <!-- Header -->
+    <header class="header">
+        <div>
+            <h2>สวัสดีค่ะ 🌿</h2>
+            <p>พร้อมเริ่มวันใหม่ไหม?</p>
+        </div>
+
+        <img src="images/mascot.png"
+             alt="Mascot"
+             class="mascot">
+    </header>
+
+    <!-- Date Card -->
+    <section class="date-card">
+        <div>
+            <small>วันที่</small>
+            <h3 id="current-date">16 กันยายน 2569</h3>
+        </div>
+
+        <span class="calendar-icon">📅</span>
+    </section>
+
+    <!-- Summary -->
+    <section class="section">
+        <h3>สรุปวันนี้</h3>
+
+        <div class="summary-container">
+
+            <div class="summary-card completed">
+                <p>เสร็จแล้ว</p>
+                <h2>0</h2>
+            </div>
+
+            <div class="summary-card doing">
+                <p>กำลังทำ</p>
+                <h2>0</h2>
+            </div>
+
+            <div class="summary-card waiting">
+                <p>รอทำ</p>
+                <h2>0</h2>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Activity List -->
+    <section class="section">
+
+        <div class="section-header">
+            <h3>กิจกรรมวันนี้</h3>
+            <a href="pages/activity.html">ทั้งหมด ›</a>
+        </div>
+
+        <div class="activity-list">
+
+            <div class="activity-item">
+                <span class="status-icon green">✓</span>
+                <span class="time">09:00</span>
+                <span class="activity-name">ออกกำลังกาย</span>
+                <span class="status completed-text">
+                    เสร็จแล้ว
+                </span>
+            </div>
+
+            <div class="activity-item">
+                <span class="status-icon orange">○</span>
+                <span class="time">11:00</span>
+                <span class="activity-name">เรียนภาษาอังกฤษ</span>
+                <span class="status doing-text">
+                    กำลังทำ
+                </span>
+            </div>
+
+            <div class="activity-item">
+                <span class="status-icon gray">○</span>
+                <span class="time">14:00</span>
+                <span class="activity-name">ไปซื้อของ</span>
+                <span class="status waiting-text">
+                    รอทำ
+                </span>
+            </div>
+
+            <div class="activity-item">
+                <span class="status-icon gray">○</span>
+                <span class="time">19:00</span>
+                <span class="activity-name">อ่านหนังสือ</span>
+                <span class="status waiting-text">
+                    รอทำ
+                </span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Add Activity Button -->
+    <button class="add-button">
+        + เพิ่มกิจกรรม
+    </button>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+
+        <a href="index.html" class="nav-item active">
+            <span>⌂</span>
+            <small>หน้าหลัก</small>
+        </a>
+
+        <a href="page2.html" class="nav-item">
+            <span>▦</span>
+            <small>ปฏิทิน</small>
+        </a>
+
+        <a href="pages/activity.html" class="nav-item">
+            <span>◉</span>
+            <small>กิจกรรม</small>
+        </a>
+
+        <a href="pages/report.html" class="nav-item">
+            <span>▤</span>
+            <small>รายงาน</small>
+        </a>
+
+        <a href="pages/profile.html" class="nav-item">
+            <span>♙</span>
+            <small>โปรไฟล์</small>
+        </a>
+
+    </nav>
+
+</div>
+
+</body>
+</html>
